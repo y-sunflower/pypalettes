@@ -158,12 +158,6 @@ _Click on the image to get the associated code!_
 
 <br><br>
 
-## Development checks
-
-From a checkout, run `uv run prek install` to enable the Git hooks locally.
-Run `uv run prek run --all-files` to check the entire repository using
-the hooks in `.pre-commit-config.yaml`.
-
 ## Acknowledgements
 
 `PyPalettes` is **highly** inspired (and relies on for the first one)
